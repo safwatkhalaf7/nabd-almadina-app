@@ -1,0 +1,16 @@
+{
+  "name": "nabd-almadina-server",
+  "version": "1.0.0",
+  "description": "Backend for Nabd Almadina App",
+  "main": "api/server.js",
+  "scripts": {
+    "start": "node api/server.js"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.1.3",
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "helmet": "^7.0.0",
+    "node-fetch": "^2.7.0"
+  }
+}
